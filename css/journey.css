@@ -1,0 +1,953 @@
+   NURSEMAP CANADA - YOUR JOURNEY PAGE
+========================================== */
+
+.journey-page-hero {
+  background: linear-gradient(135deg, #f0f8fa, #e7f5f6);
+  padding: 90px 8%;
+  overflow: hidden;
+}
+
+.journey-hero-inner {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.journey-eyebrow {
+  display: inline-block;
+  color: #0d9e9a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.journey-hero-text h1 {
+  color: #0b2340;
+  font-size: clamp(36px, 5vw, 57px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+  font-weight: 800;
+}
+
+.journey-hero-text h1 span {
+  color: #0d9e9a;
+}
+
+.journey-hero-text > p {
+  color: #53677b;
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 650px;
+}
+
+.journey-hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.journey-hero-buttons a {
+  text-decoration: none;
+}
+
+.journey-hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.journey-visual-card {
+  width: 100%;
+  max-width: 490px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(11, 35, 64, 0.10);
+}
+
+.journey-visual-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf1f4;
+  color: #0b2340;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.journey-visual-dot {
+  width: 11px;
+  height: 11px;
+  background: #0d9e9a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px #e4f5f4;
+}
+
+.journey-visual-road {
+  padding: 25px 0 10px;
+}
+
+.journey-road-step {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.journey-road-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 28px;
+  background: #dcebea;
+  left: 22px;
+  bottom: -2px;
+}
+
+.journey-road-number {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #e5f6f5;
+  color: #0d9e9a;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.journey-road-step strong {
+  display: block;
+  color: #0b2340;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.journey-road-step small {
+  display: block;
+  color: #718195;
+  font-size: 12px;
+}
+
+.journey-visual-footer {
+  background: #f1f8fa;
+  padding: 15px;
+  border-radius: 12px;
+  color: #0b2340;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.journey-visual-footer span {
+  color: #0d9e9a;
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* INTRO */
+
+.journey-page-intro {
+  padding: 85px 8%;
+  background: #ffffff;
+}
+
+.journey-intro-inner {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.journey-intro-inner h2,
+.journey-steps-heading h2 {
+  color: #0b2340;
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.3;
+  margin-bottom: 22px;
+}
+
+.journey-intro-inner p {
+  color: #607184;
+  font-size: 16px;
+  line-height: 1.85;
+  margin-bottom: 15px;
+}
+
+/* STEP SECTION */
+
+.journey-steps-section {
+  background: #f6f9fc;
+  padding: 85px 8%;
+}
+
+.journey-steps-heading {
+  max-width: 800px;
+  text-align: center;
+  margin: 0 auto 55px;
+}
+
+.journey-steps-heading > p {
+  color: #607184;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.journey-steps-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.journey-step-card {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 25px;
+  background: #ffffff;
+  padding: 32px;
+  margin-bottom: 24px;
+  border-radius: 20px;
+  border: 1px solid #e6edf3;
+  box-shadow: 0 7px 28px rgba(11, 35, 64, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.journey-step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(11, 35, 64, 0.08);
+}
+
+.journey-step-number {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  background: #e5f6f5;
+  color: #0d9e9a;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.journey-step-label {
+  color: #0d9e9a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.journey-step-content h3 {
+  color: #0b2340;
+  font-size: 23px;
+  line-height: 1.4;
+  margin-bottom: 13px;
+}
+
+.journey-step-content > p {
+  color: #607184;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.journey-step-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.journey-step-tags span {
+  background: #f0f8fa;
+  color: #087b78;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 50px;
+}
+
+/* PREPARATION SECTION */
+
+.journey-preparation-section {
+  background: #ffffff;
+  padding: 85px 8%;
+}
+
+.journey-preparation-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.journey-preparation-text h2 {
+  color: #0b2340;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.journey-preparation-text > p {
+  color: #607184;
+  line-height: 1.85;
+  font-size: 16px;
+  margin-bottom: 27px;
+}
+
+.journey-preparation-text .btn-primary {
+  display: inline-block;
+  background: #0d9e9a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 15px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.journey-preparation-text .btn-primary:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+.journey-checklist {
+  background: #f1f8fa;
+  padding: 30px;
+  border-radius: 22px;
+}
+
+.journey-checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 10px;
+  border-bottom: 1px solid #e0eded;
+}
+
+.journey-checklist-item:last-child {
+  border-bottom: none;
+}
+
+.journey-checklist-item > span {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9f2ef;
+  color: #0d9e9a;
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.journey-checklist-item p {
+  color: #0b2340;
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+/* IMPORTANT INFORMATION */
+
+.journey-important-section {
+  padding: 30px 8% 80px;
+  background: #ffffff;
+}
+
+.journey-important-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 22px;
+  background: #fff9e9;
+  border: 1px solid #f1e4c3;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.journey-important-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6e8bd;
+  color: #8a671a;
+  font-size: 20px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+
+.journey-important-inner h3 {
+  color: #0b2340;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.journey-important-inner p {
+  color: #716344;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* CTA */
+
+.journey-page-cta {
+  background: #0b2340;
+  padding: 85px 8%;
+  text-align: center;
+}
+
+.journey-cta-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.journey-page-cta .journey-eyebrow {
+  color: #68d2ce;
+}
+
+.journey-page-cta h2 {
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.journey-page-cta p {
+  color: #c9d7e4;
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.journey-page-cta .btn-primary {
+  display: inline-block;
+  background: #0d9e9a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 15px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.journey-page-cta .btn-primary:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+/* JOURNEY HERO BUTTONS */
+
+.journey-page-hero .btn-primary {
+  display: inline-block;
+  background: #0d9e9a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.journey-page-hero .btn-primary:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+.journey-page-hero .btn-secondary {
+  display: inline-block;
+  border: 1px solid #0b2340;
+  color: #0b2340;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.journey-page-hero .btn-secondary:hover {
+  background: #0b2340;
+  color: #ffffff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .journey-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .journey-hero-text {
+    text-align: center;
+  }
+
+  .journey-hero-text > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .journey-hero-buttons {
+    justify-content: center;
+  }
+
+  .journey-preparation-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .journey-page-hero,
+  .journey-page-intro,
+  .journey-steps-section,
+  .journey-preparation-section,
+  .journey-page-cta {
+    padding: 60px 22px;
+  }
+
+  .journey-hero-text h1 {
+    font-size: 35px;
+  }
+
+  .journey-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .journey-hero-buttons a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .journey-visual-card {
+    padding: 22px;
+  }
+
+  .journey-step-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px;
+  }
+
+  .journey-step-number {
+    width: 58px;
+    height: 58px;
+    font-size: 20px;
+    border-radius: 16px;
+  }
+
+  .journey-step-content h3 {
+    font-size: 21px;
+  }
+
+  .journey-checklist {
+    padding: 20px;
+  }
+
+  .journey-important-section {
+    padding: 20px 22px 60px;
+  }
+
+  .journey-important-inner {
+    padding: 22px;
+    flex-direction: column;
+  }
+
+  .journey-page-cta h2 {
+    font-size: 31px;
+  }
+}
+
+/* ==========================================
+   JOURNEY PAGE - ECA COMPARISON GUIDE
+========================================== */
+
+.journey-eca-section {
+  padding: 85px 8%;
+  background: #f6f9fc;
+}
+
+.journey-eca-heading {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 45px;
+}
+
+.journey-eca-heading h2 {
+  color: #0b2340;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.journey-eca-subtitle {
+  color: #607184;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.journey-eca-intro {
+  max-width: 1000px;
+  margin: 0 auto 28px;
+  background: #ffffff;
+  border: 1px solid #e5edf3;
+  border-radius: 20px;
+  padding: 35px;
+}
+
+.journey-eca-intro h3 {
+  color: #0b2340;
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.journey-eca-intro p {
+  color: #607184;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 15px;
+}
+
+.journey-eca-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* IMPORTANT NURSING NOTICE */
+
+.journey-eca-note {
+  max-width: 1000px;
+  margin: 0 auto 45px;
+  background: #e9f7f6;
+  border-left: 5px solid #0d9e9a;
+  padding: 25px 30px;
+  border-radius: 12px;
+  color: #284e5b;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.journey-eca-note strong {
+  color: #0b2340;
+}
+
+/* TABLE */
+
+.journey-eca-table-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.journey-eca-table-wrap > h3 {
+  color: #0b2340;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.journey-eca-table-caption {
+  color: #718195;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.journey-eca-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(11, 35, 64, 0.05);
+}
+
+.journey-eca-table th {
+  background: #0b2340;
+  color: #ffffff;
+  text-align: left;
+  padding: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.journey-eca-table td {
+  padding: 20px 18px;
+  color: #526477;
+  font-size: 14px;
+  line-height: 1.7;
+  border-bottom: 1px solid #eaf0f4;
+  vertical-align: top;
+}
+
+.journey-eca-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.journey-eca-table tbody tr:hover {
+  background: #f8fbfc;
+}
+
+.journey-eca-table td strong {
+  display: block;
+  color: #0b2340;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.eca-provider-type {
+  display: block;
+  font-size: 12px;
+  color: #8190a0;
+  line-height: 1.5;
+}
+
+.eca-closed-provider {
+  background: #fff7ed;
+}
+
+.eca-closed-provider td {
+  color: #855b37;
+}
+
+.eca-closed-provider td strong {
+  color: #9a5b20;
+}
+
+/* CHOOSING A PROVIDER */
+
+.journey-eca-choosing {
+  max-width: 1200px;
+  margin: 65px auto 0;
+}
+
+.journey-eca-choosing > h3 {
+  color: #0b2340;
+  font-size: 30px;
+  margin-bottom: 28px;
+}
+
+.journey-eca-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.journey-eca-choose-grid > div {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #e5edf3;
+  transition: 0.3s ease;
+}
+
+.journey-eca-choose-grid > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(11, 35, 64, 0.07);
+}
+
+.journey-eca-choose-grid > div > span {
+  display: inline-flex;
+  width: 45px;
+  height: 45px;
+  align-items: center;
+  justify-content: center;
+  background: #e5f6f5;
+  color: #0d9e9a;
+  border-radius: 12px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.journey-eca-choose-grid h4 {
+  color: #0b2340;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.journey-eca-choose-grid p {
+  color: #607184;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* FOOTER NOTE */
+
+.journey-eca-footer-note {
+  max-width: 1200px;
+  margin: 30px auto 0;
+  padding: 22px 25px;
+  border-radius: 12px;
+  background: #fff9e9;
+  border: 1px solid #f1e4c3;
+}
+
+.journey-eca-footer-note p {
+  color: #716344;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.journey-eca-footer-note strong {
+  color: #0b2340;
+}
+
+/* RESPONSIVE ECA TABLE */
+
+@media (max-width: 900px) {
+  .journey-eca-table-wrap {
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .journey-eca-table {
+    min-width: 850px;
+  }
+
+  .journey-eca-choose-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .journey-eca-section {
+    padding: 60px 22px;
+  }
+
+  .journey-eca-intro {
+    padding: 25px;
+  }
+
+  .journey-eca-note {
+    padding: 22px;
+  }
+
+  .journey-eca-heading h2 {
+    font-size: 32px;
+  }
+
+  .journey-eca-choosing {
+    margin-top: 45px;
+  }
+
+  .journey-eca-choosing > h3 {
+    font-size: 26px;
+  }
+
+  .journey-eca-choose-grid > div {
+    padding: 25px;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+
+    .team-members-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-approach-points {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+    .team-hero {
+        padding: 70px 6%;
+    }
+
+    .team-hero h1 {
+        font-size: 42px;
+        letter-spacing: -1.5px;
+    }
+
+    .team-hero p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .team-members-section {
+        padding: 15px 6% 65px;
+    }
+
+    .team-members-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .team-member-image {
+        height: 270px;
+    }
+
+    .team-approach-section {
+        padding: 65px 6%;
+    }
+
+    .team-approach-content h2 {
+        font-size: 33px;
+    }
+
+    .team-approach-points {
+        gap: 12px;
+    }
+
+    .team-approach-point {
+        padding: 18px;
+    }
+
+    .team-cta-section {
+        padding: 60px 6%;
+    }
+
+    .team-cta-section h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* ==========================================
+   17. SMALL MOBILE SCREENS
+   ========================================== */
+
+@media (max-width: 400px) {
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .hero-image-wrapper {
+    height: 330px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+}

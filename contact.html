@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Get started with NurseMap Canada. Tell us about your nursing education, work experience and Canadian registration goals.">
+
+  <title>Contact Us | NurseMap Canada</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+
+      <a href="index.html" class="brand">
+        <img src="assets/nursemap-logo.png" alt="NurseMap Canada Logo">
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Our Services</a>
+        <a href="journey.html">Our Journey</a>
+        <a href="about.html">About Us</a>
+        <a href="team.html">Our Team</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html" class="active">Contact Us</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- CONTACT / INTAKE PAGE -->
+  <main class="nursemap-contact-page">
+
+    <!-- INTRODUCTION -->
+    <section class="intake-hero">
+
+      <div class="intake-hero-content">
+
+        <span class="intake-label">LET'S GET STARTED</span>
+
+        <h1>Start Your Nursing Journey <span>in Canada</span></h1>
+
+        <p>
+          Every nursing journey is different. Tell us about your educational
+          background, professional experience and goals so we can better
+          understand your situation and guide you toward the appropriate pathway.
+        </p>
+
+        <div class="intake-hero-note">
+          <span>✓</span>
+          <p>Complete the form below to help our team understand your nursing background.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FORM SECTION -->
+    <section class="intake-form-section">
+
+      <div class="intake-form-wrapper">
+
+        <div class="intake-form-heading">
+
+          <span class="intake-label">INITIAL ASSESSMENT</span>
+
+          <h2>Applicant Information Form</h2>
+
+          <p>
+            Please provide accurate information. Fields marked with
+            <span class="required-mark">*</span> are required.
+          </p>
+
+        </div>
+
+
+        <form class="nursemap-intake-form" id="nursemapIntakeForm">
+
+          <!-- SECTION 1: PERSONAL INFORMATION -->
+          <div class="intake-form-card">
+
+            <div class="intake-section-heading">
+              <span class="intake-number">01</span>
+
+              <div>
+                <h3>Personal Information</h3>
+                <p>Tell us a little about yourself.</p>
+              </div>
+            </div>
+
+            <div class="intake-grid">
+
+              <div class="intake-field">
+                <label for="fullName">Full Name <span>*</span></label>
+                <input type="text" id="fullName" name="full_name"
+                       placeholder="Enter your full name" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="email">Email Address <span>*</span></label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="phone">Phone Number / WhatsApp <span>*</span></label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="+234 800 000 0000" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="dob">Date of Birth <span>*</span></label>
+                <input type="date" id="dob" name="date_of_birth" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="countryResidence">Country of Residence <span>*</span></label>
+                <input type="text" id="countryResidence" name="country_of_residence"
+                       placeholder="Where do you currently live?" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="nationality">Nationality <span>*</span></label>
+                <input type="text" id="nationality" name="nationality"
+                       placeholder="Enter your nationality" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="contactMethod">Preferred Method of Contact <span>*</span></label>
+                <select id="contactMethod" name="preferred_contact" required>
+                  <option value="">Select preferred contact</option>
+                  <option value="email">Email</option>
+                  <option value="phone">Phone Call</option>
+                  <option value="whatsapp">WhatsApp</option>
+                </select>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- SECTION 2: EDUCATIONAL BACKGROUND -->
+          <div class="intake-form-card">
+
+            <div class="intake-section-heading">
+              <span class="intake-number">02</span>
+
+              <div>
+                <h3>Educational Background</h3>
+                <p>Tell us about your nursing education and qualifications.</p>
+              </div>
+            </div>
+
+            <div class="intake-grid">
+
+              <div class="intake-field">
+                <label for="qualification">Nursing Qualification <span>*</span></label>
+                <select id="qualification" name="nursing_qualification" required>
+                  <option value="">Select qualification</option>
+                  <option value="diploma">Diploma in Nursing</option>
+                  <option value="bsc">Bachelor of Science in Nursing (BSc/BSN)</option>
+                  <option value="masters">Master's Degree in Nursing</option>
+                  <option value="phd">PhD in Nursing</option>
+                  <option value="other">Other Nursing Qualification</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="highestEducation">Highest Level of Education <span>*</span></label>
+                <select id="highestEducation" name="highest_education" required>
+                  <option value="">Select education level</option>
+                  <option value="diploma">Diploma</option>
+                  <option value="bachelors">Bachelor's Degree</option>
+                  <option value="masters">Master's Degree</option>
+                  <option value="doctorate">Doctorate</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="institution">Name of Nursing Institution <span>*</span></label>
+                <input type="text" id="institution" name="nursing_institution"
+                       placeholder="Name of your nursing school" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="educationCountry">Country of Education <span>*</span></label>
+                <input type="text" id="educationCountry" name="education_country"
+                       placeholder="Country where you studied" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="graduationYear">Year of Graduation <span>*</span></label>
+                <input type="number" id="graduationYear" name="graduation_year"
+                       placeholder="e.g. 2020" min="1950" max="2100" required>
+              </div>
+
+              <div class="intake-field">
+                <label for="qualificationStatus">Qualification Status <span>*</span></label>
+                <select id="qualificationStatus" name="qualification_status" required>
+                  <option value="">Select status</option>
+                  <option value="completed">Completed</option>
+                  <option value="in_progress">Currently in Progress</option>
+                </select>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- SECTION 3: WORKING HISTORY -->
+          <div class="intake-form-card">
+
+            <div class="intake-section-heading">
+              <span class="intake-number">03</span>
+
+              <div>
+                <h3>Professional Working History</h3>
+                <p>Tell us about your nursing experience.</p>
+              </div>
+            </div>
+
+            <div class="intake-grid">
+
+              <div class="intake-field">
+                <label for="currentlyWorking">Are you currently working as a nurse? <span>*</span></label>
+                <select id="currentlyWorking" name="currently_working" required>
+                  <option value="">Select answer</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="jobTitle">Current / Most Recent Job Title</label>
+                <input type="text" id="jobTitle" name="job_title"
+                       placeholder="e.g. Registered Nurse">
+              </div>
+
+              <div class="intake-field">
+                <label for="employer">Current / Most Recent Employer</label>
+                <input type="text" id="employer" name="employer"
+                       placeholder="Hospital or healthcare facility">
+              </div>
+
+              <div class="intake-field">
+                <label for="practiceCountry">Country of Nursing Practice</label>
+                <input type="text" id="practiceCountry" name="practice_country"
+                       placeholder="Where have you practiced nursing?">
+              </div>
+
+              <div class="intake-field">
+                <label for="experience">Years of Nursing Experience <span>*</span></label>
+                <select id="experience" name="years_experience" required>
+                  <option value="">Select experience</option>
+                  <option value="none">No experience yet</option>
+                  <option value="less1">Less than 1 year</option>
+                  <option value="1-2">1–2 years</option>
+                  <option value="3-5">3–5 years</option>
+                  <option value="6-10">6–10 years</option>
+                  <option value="10plus">More than 10 years</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="specialization">Area of Specialization</label>
+                <select id="specialization" name="specialization">
+                  <option value="">Select area</option>
+                  <option value="medical_surgical">Medical-Surgical</option>
+                  <option value="emergency">Emergency</option>
+                  <option value="icu">Intensive Care (ICU)</option>
+                  <option value="pediatrics">Pediatrics</option>
+                  <option value="maternity">Maternity / Obstetrics</option>
+                  <option value="community">Community Health</option>
+                  <option value="mental_health">Mental Health</option>
+                  <option value="theatre">Operating Theatre</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="intake-field intake-full-field">
+              <label for="workHistory">Additional Working History</label>
+              <textarea id="workHistory" name="work_history"
+                        rows="5"
+                        placeholder="You can briefly describe your previous nursing roles, hospitals, responsibilities and experience here."></textarea>
+            </div>
+
+          </div>
+
+
+          <!-- SECTION 4: CANADIAN NURSING JOURNEY -->
+          <div class="intake-form-card">
+
+            <div class="intake-section-heading">
+              <span class="intake-number">04</span>
+
+              <div>
+                <h3>Your Canadian Nursing Journey</h3>
+                <p>Tell us about any steps you have already taken.</p>
+              </div>
+            </div>
+
+            <div class="intake-grid">
+
+              <div class="intake-field">
+                <label for="registrationStarted">Have you started your Canadian registration process? <span>*</span></label>
+                <select id="registrationStarted" name="registration_started" required>
+                  <option value="">Select answer</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="ecaCompleted">Have you completed an ECA? <span>*</span></label>
+                <select id="ecaCompleted" name="eca_completed" required>
+                  <option value="">Select answer</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="in_progress">Currently in Progress</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="ecaOrganization">ECA Organization</label>
+                <select id="ecaOrganization" name="eca_organization">
+                  <option value="">Select organization</option>
+                  <option value="wes">WES</option>
+                  <option value="iqas">IQAS</option>
+                  <option value="ices">ICES</option>
+                  <option value="ces">CES</option>
+                  <option value="icas">ICAS</option>
+                  <option value="other">Other</option>
+                  <option value="none">Not Applicable</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="regulatorApplied">Have you applied to a Canadian nursing regulator?</label>
+                <select id="regulatorApplied" name="regulator_applied">
+                  <option value="">Select answer</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="province">Province of Interest <span>*</span></label>
+                <select id="province" name="province_of_interest" required>
+                  <option value="">Select province</option>
+                  <option value="alberta">Alberta</option>
+                  <option value="british_columbia">British Columbia</option>
+                  <option value="manitoba">Manitoba</option>
+                  <option value="new_brunswick">New Brunswick</option>
+                  <option value="newfoundland">Newfoundland and Labrador</option>
+                  <option value="nova_scotia">Nova Scotia</option>
+                  <option value="ontario">Ontario</option>
+                  <option value="pei">Prince Edward Island</option>
+                  <option value="quebec">Quebec</option>
+                  <option value="saskatchewan">Saskatchewan</option>
+                  <option value="territories">Territories</option>
+                  <option value="not_sure">Not Sure Yet</option>
+                </select>
+              </div>
+
+              <div class="intake-field">
+                <label for="nursingExam">Have you taken NCLEX-RN or another nursing exam?</label>
+                <select id="nursingExam" name="nursing_exam">
+                  <option value="">Select answer</option>
+                  <option value="nclex_passed">NCLEX-RN — Passed</option>
+                  <option value="nclex_failed">NCLEX-RN — Attempted</option>
+                  <option value="other_exam">Other Nursing Exam</option>
+                  <option value="not_taken">Not Yet</option>
+                </select>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- SECTION 5: GOALS -->
+          <div class="intake-form-card">
+
+            <div class="intake-section-heading">
+              <span class="intake-number">05</span>
+
+              <div>
+                <h3>Your Goals & Support Needed</h3>
+                <p>How can NurseMap Canada help you?</p>
+              </div>
+            </div>
+
+            <div class="intake-field intake-full-field">
+              <label for="mainGoal">What is your main goal? <span>*</span></label>
+
+              <select id="mainGoal" name="main_goal" required>
+                <option value="">Select your goal</option>
+                <option value="registration">Canadian Nursing Registration</option>
+                <option value="nclex">NCLEX Preparation</option>
+                <option value="eca">Education Credential Assessment (ECA)</option>
+                <option value="immigration">Immigration Pathway Guidance</option>
+                <option value="employment">Nursing Employment Guidance</option>
+                <option value="multiple">Multiple Services</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="intake-field intake-full-field">
+              <label for="message">Tell Us More About Your Situation</label>
+
+              <textarea id="message" name="message" rows="6"
+                placeholder="Share your questions, challenges, plans or the type of support you are looking for."></textarea>
+            </div>
+
+          </div>
+
+
+          <!-- PRIVACY & CONSENT -->
+          <div class="intake-consent">
+
+            <label class="intake-checkbox">
+
+              <input type="checkbox" name="privacy_consent" required>
+
+              <span>
+                I confirm that the information provided is accurate to the best
+                of my knowledge, and I consent to NurseMap Canada using this
+                information to review my inquiry and contact me regarding the
+                services I have requested. <span class="required-mark">*</span>
+              </span>
+
+            </label>
+
+          </div>
+
+
+          <!-- SUBMIT BUTTON -->
+          <div class="intake-submit-area">
+
+            <button type="submit" class="intake-submit-btn">
+              Submit My Information
+              <span>→</span>
+            </button>
+
+            <p>
+              Your information is intended for NurseMap Canada's assessment
+              and follow-up purposes.
+            </p>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <p>
+        © 2026 NurseMap Canada. All rights reserved.
+      </p>
+
+      <p class="footer-credit">
+        Design by <strong>DTECH IT</strong>
+      </p>
+
+    </div>
+  </footer>
+
+
+  <!-- DEMO FORM NOTICE -->
+  <script>
+    document.getElementById("nursemapIntakeForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      alert("This form design is ready, but submissions are not connected yet. Your information has NOT been sent or saved.");
+
+    });
+  </script>
+
+</body>
+</html>

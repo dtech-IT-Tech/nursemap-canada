@@ -1,0 +1,4112 @@
+/* ==========================================
+   NURSEMAP CANADA - COMPLETE STYLESHEET
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+
+/* ==========================================
+   1. GLOBAL SETTINGS
+   ========================================== */
+
+:root {
+  --navy: #0B2340;
+  --teal: #0D9E9A;
+  --teal-dark: #087b78;
+  --gold: #D7A84B;
+  --ink: #18304a;
+  --muted: #66778a;
+  --pale: #f1f8f8;
+  --white: #ffffff;
+  --border: #e4ecef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Manrope', sans-serif;
+  color: var(--navy);
+  margin-top: 0;
+}
+
+
+/* ==========================================
+   2. HEADER
+   ========================================== */
+
+.site-header {
+  height: 92px;
+  padding: 0 6.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid rgba(11, 35, 64, 0.06);
+}
+
+.brand img {
+  width: 230px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.main-nav > a:not(.nav-cta) {
+  color: #40566c;
+}
+
+.main-nav > a:hover {
+  color: var(--teal);
+}
+
+.nav-cta {
+  background: var(--navy);
+  color: #ffffff !important;
+  padding: 14px 20px;
+  border-radius: 8px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 24px;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+
+/* ==========================================
+   3. HERO SECTION
+   ========================================== */
+
+.hero {
+  padding: 55px 6% 60px;
+  min-height: 640px;
+
+  display: grid;
+  grid-template-columns: 0.90fr 1.10fr;
+  align-items: center;
+  gap: 35px;
+
+  background: linear-gradient(
+    110deg,
+    #f5fbfb 0%,
+    #ffffff 50%,
+    #f1f8f8 100%
+  );
+
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 610px;
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--teal-dark);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.hero h1 {
+  font-size: clamp(42px, 4.8vw, 66px);
+  line-height: 1.09;
+  letter-spacing: -2px;
+  margin: 20px 0;
+}
+
+.hero h1 span,
+h2 span {
+  color: var(--teal);
+}
+
+.hero-content > p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--muted);
+  max-width: 530px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+
+/* ==========================================
+   4. BUTTONS
+   ========================================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 15px 21px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.button-primary {
+  background: var(--teal);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(13, 158, 154, 0.18);
+}
+
+.button-primary:hover {
+  background: var(--teal-dark);
+  transform: translateY(-2px);
+}
+
+.button-outline {
+  border: 1px solid #d6e2e8;
+  color: var(--navy);
+  background: #ffffff;
+}
+
+.button-outline:hover {
+  border-color: var(--teal);
+  color: var(--teal-dark);
+}
+
+
+/* ==========================================
+   5. HERO TRUST MESSAGE
+   ========================================== */
+
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.trust-icon {
+  height: 42px;
+  width: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e0f4f1;
+  color: var(--teal);
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.hero-trust strong,
+.hero-trust small {
+  display: block;
+}
+
+.hero-trust strong {
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.hero-trust small {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+
+/* ==========================================
+   6. HERO IMAGE - FULL WIDTH RIGHT SIDE
+   ========================================== */
+
+.hero-visual {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 530px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image-wrapper {
+  position: relative;
+
+  width: 100%;
+  max-width: none;
+  height: 530px;
+
+  overflow: visible;
+  border-radius: 28px;
+}
+
+.hero-nurse-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center 35%;
+
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(11, 35, 64, 0.12);
+}
+
+
+/* Floating message over image */
+
+.floating-note {
+  position: absolute;
+  bottom: 25px;
+  left: 20px;
+
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  box-shadow: 0 12px 32px rgba(11, 35, 64, 0.15);
+
+  padding: 14px 17px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  z-index: 3;
+}
+
+.note-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e3f5f2;
+  color: var(--teal);
+
+  display: grid;
+  place-items: center;
+
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.floating-note strong,
+.floating-note small {
+  display: block;
+}
+
+.floating-note strong {
+  font-size: 12px;
+  color: var(--navy);
+}
+
+.floating-note small {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+
+/* ==========================================
+   7. INTRO STRIP
+   ========================================== */
+
+.intro-strip {
+  padding: 23px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--navy);
+  color: #ffffff;
+  gap: 20px;
+}
+
+.intro-strip strong,
+.intro-strip span {
+  display: block;
+}
+
+.intro-strip strong {
+  font: 700 16px Manrope;
+  margin-bottom: 5px;
+}
+
+.intro-strip span {
+  font-size: 13px;
+  color: #c5d5e2;
+}
+
+.intro-strip a {
+  font-size: 13px;
+  color: #7de0d8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+
+/* ==========================================
+   8. GENERAL SECTIONS
+   ========================================== */
+
+.section {
+  padding: 90px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 660px;
+  margin: 0 auto 42px;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  letter-spacing: -1px;
+  margin: 13px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+
+/* ==========================================
+   9. SERVICES
+   ========================================== */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  padding: 28px 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #ffffff;
+  transition: 0.25s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px rgba(11, 35, 64, 0.06);
+  border-color: #b9e4e1;
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #e7f6f4;
+  color: var(--teal);
+
+  display: grid;
+  place-items: center;
+
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.service-card h3 {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.service-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+  min-height: 88px;
+}
+
+.service-card > a {
+  font-size: 13px;
+  color: var(--teal-dark);
+  font-weight: 700;
+}
+
+
+/* ==========================================
+   10. JOURNEY SECTION
+   ========================================== */
+
+.journey-section {
+  padding: 85px 7%;
+  background: var(--pale);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.journey-copy h2 {
+  font-size: 40px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.journey-copy p {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 490px;
+  margin-bottom: 26px;
+}
+
+.journey-steps {
+  display: grid;
+  gap: 12px;
+}
+
+.journey-step {
+  display: flex;
+  gap: 18px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e4efef;
+}
+
+.journey-step > span {
+  font: 800 20px Manrope;
+  color: var(--teal);
+}
+
+.journey-step h3 {
+  font-size: 15px;
+  margin: 0 0 5px;
+}
+
+.journey-step p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   11. ABOUT SECTION
+   ========================================== */
+
+.about-section {
+  padding: 85px 10%;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-mark {
+  height: 160px;
+  width: 160px;
+  border-radius: 38px;
+  background: var(--navy);
+
+  display: grid;
+  place-items: center;
+
+  color: #ffffff;
+  font: 800 90px Manrope;
+  position: relative;
+}
+
+.about-mark span {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  color: #4fd0c4;
+  font-size: 34px;
+}
+
+.about-section h2 {
+  font-size: 34px;
+  line-height: 1.25;
+  margin: 14px 0;
+}
+
+.about-section p {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 700px;
+}
+
+.text-link {
+  color: var(--teal-dark);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+
+/* ==========================================
+   12. CONTACT SECTION
+   ========================================== */
+
+.contact-section {
+  padding: 62px 7%;
+  background: var(--teal);
+  color: #ffffff;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.contact-section .eyebrow {
+  color: #d4fffb;
+}
+
+.contact-section h2 {
+  color: #ffffff;
+  font-size: 40px;
+  line-height: 1.15;
+  margin: 14px 0;
+}
+
+.contact-section h2 span {
+  color: #d5fff9;
+}
+
+.contact-section p {
+  color: #e4fffc;
+}
+
+.button-white {
+  background: #ffffff;
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+
+/* ==========================================
+   13. FAQ SECTION
+   ========================================== */
+
+.faq-section {
+  padding: 80px 7%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.faq-section details {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+}
+
+.faq-section summary {
+  font-weight: 700;
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.faq-section details p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* ==========================================
+   14. FOOTER
+   ========================================== */
+
+.site-footer {
+  padding: 42px 7%;
+  text-align: center;
+  background: #081b31;
+  color: #c0d0dc;
+}
+
+.site-footer img {
+  width: 220px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.site-footer p {
+  font-size: 13px;
+}
+
+.site-footer small {
+  display: block;
+  margin-top: 16px;
+  font-size: 11px;
+}
+
+.disclaimer {
+  max-width: 760px;
+  margin: 15px auto 0 !important;
+  color: #9fb1c1;
+}
+
+
+/* ==========================================
+   15. TABLET RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 1050px) {
+
+  .main-nav {
+    gap: 16px;
+    font-size: 12px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 25px;
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .brand img {
+    width: 190px;
+  }
+
+  .hero-visual {
+    min-height: 480px;
+  }
+
+  .hero-image-wrapper {
+    height: 480px;
+  }
+
+}
+
+
+/* ==========================================
+   16. MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 760px) {
+
+  /* Header */
+
+  .site-header {
+    height: 75px;
+    padding: 0 5%;
+  }
+
+  .brand img {
+    width: 170px;
+    height: 62px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    right: 0;
+
+    background: #ffffff;
+    padding: 22px 5%;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 10px 20px rgba(11, 35, 64, 0.06);
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .main-nav a {
+    padding: 7px;
+  }
+
+  .main-nav .nav-cta {
+    text-align: center;
+  }
+
+
+  /* Hero */
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 6% 50px;
+    gap: 25px;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: none;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-content > p {
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .button {
+    padding: 14px 17px;
+    font-size: 13px;
+  }
+
+  .hero-trust {
+    margin-top: 28px;
+  }
+
+
+  /* Mobile hero photo */
+
+  .hero-visual {
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    padding: 0 0 35px;
+  }
+
+  .hero-image-wrapper {
+    width: 100%;
+    max-width: none;
+    height: 420px;
+    border-radius: 22px;
+  }
+
+  .hero-nurse-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 22px;
+    object-position: center 30%;
+  }
+
+  .floating-note {
+    left: 12px;
+    bottom: -18px;
+    padding: 12px 14px;
+  }
+
+
+  /* Intro strip */
+
+  .intro-strip {
+    padding: 22px 6%;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+
+  /* General sections */
+
+  .section {
+    padding: 65px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 31px;
+  }
+
+
+  /* Services */
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card p {
+    min-height: 0;
+  }
+
+
+  /* Journey */
+
+  .journey-section {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+    gap: 35px;
+  }
+
+  .journey-copy h2 {
+    font-size: 34px;
+  }
+
+
+  /* About */
+
+  .about-section {
+    padding: 65px 6%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-mark {
+    height: 110px;
+    width: 110px;
+    font-size: 65px;
+    border-radius: 25px;
+  }
+
+  .about-mark span {
+    font-size: 25px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .about-section h2 {
+    font-size: 29px;
+  }
+
+
+  /* Contact */
+
+  .contact-section {
+    padding: 55px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-section h2 {
+    font-size: 34px;
+  }
+
+
+  /* FAQ */
+
+  .faq-section {
+    padding: 65px 6%;
+  }
+
+
+  /* Footer */
+
+  .site-footer {
+    padding: 35px 6%;
+  }
+
+}
+
+/* =================================
+   NURSEMAP CANADA - OUR TEAM PAGE
+================================= */
+
+.team-hero {
+    padding: 100px 7% 90px;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(13, 158, 154, 0.09),
+            transparent 35%
+        ),
+        linear-gradient(110deg, #f3fafa, #ffffff 70%);
+    text-align: center;
+}
+
+.team-hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.team-hero .eyebrow {
+    justify-content: center;
+}
+
+.team-hero h1 {
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.12;
+    margin: 22px 0;
+}
+
+.team-hero h1 span {
+    display: block;
+    color: var(--teal);
+}
+
+.team-hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.team-intro {
+    padding-bottom: 35px;
+}
+
+/* Team member grid */
+
+.team-members-section {
+    padding: 20px 7% 100px;
+}
+
+.team-members-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.team-member-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.team-member-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 45px rgba(11, 35, 64, 0.09);
+    border-color: #c5e6e3;
+}
+
+/* Placeholder profile images */
+
+.team-member-image {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.team-placeholder {
+    background:
+        radial-gradient(
+            circle at 50% 35%,
+            #ffffff,
+            #e8f5f4 75%
+        );
+    color: var(--muted);
+}
+
+.placeholder-symbol {
+    width: 95px;
+    height: 95px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--navy);
+    color: white;
+    font: 800 42px Manrope;
+    box-shadow: 0 12px 30px rgba(11, 35, 64, 0.12);
+}
+
+.team-member-image span {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+/* Profile content */
+
+.team-member-content {
+    padding: 25px;
+}
+
+.team-role {
+    display: inline-block;
+    color: var(--teal-dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.team-member-content h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.team-member-bio {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Our approach section */
+
+.team-approach-section {
+    padding: 90px 7%;
+    background: var(--pale);
+}
+
+.team-approach-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.team-approach-content h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.team-approach-content h2 span {
+    color: var(--teal);
+    display: block;
+}
+
+.team-approach-content > p {
+    max-width: 700px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.team-approach-points {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.team-approach-point {
+    display: flex;
+    gap: 14px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.team-approach-point > span {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e2f5f2;
+    color: var(--teal);
+    font-weight: 800;
+}
+
+.team-approach-point strong {
+    display: block;
+    color: var(--navy);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.team-approach-point p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Team page CTA */
+
+.team-cta-section {
+    padding: 75px 7%;
+    background: var(--teal);
+    color: white;
+    text-align: center;
+}
+
+.team-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.team-cta-section .eyebrow {
+    color: #d5fffb;
+    justify-content: center;
+}
+
+.team-cta-section h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: white;
+    margin: 18px 0;
+}
+
+.team-cta-section h2 span {
+    color: #d5fff9;
+}
+
+.team-cta-section p {
+    color: #e4fffc;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 620px;
+    margin: 0 auto 28px;
+}
+
+.team-cta-section .button {
+    display: inline-flex;
+}
+
+
+/* ==========================================
+
+
+/* HEADER SUPPORT FOR JOURNEY PAGE HTML */
+.header-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 230px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.main-nav a.active {
+  color: var(--teal);
+}
+
+/* ==========================================
+   NURSEMAP CANADA - ABOUT US PAGE
+========================================== */
+
+/* ABOUT HERO */
+
+.about-page-hero {
+  padding: 100px 7%;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(13, 158, 154, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(110deg, #f2fafa, #ffffff 70%);
+  text-align: center;
+}
+
+.about-hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  color: var(--teal-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-page-hero h1 {
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  margin: 22px 0;
+}
+
+.about-page-hero h1 span {
+  display: block;
+  color: var(--teal);
+}
+
+.about-page-hero p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.about-hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+
+/* WHO WE ARE */
+
+.about-who-section {
+  padding: 90px 8%;
+  background: #ffffff;
+}
+
+.about-who-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.about-who-visual {
+  min-height: 400px;
+  border-radius: 25px;
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(13, 158, 154, 0.15),
+      transparent 45%
+    ),
+    linear-gradient(145deg, #edf8f8, #e3f1f4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 30px;
+}
+
+.about-who-card {
+  width: 100%;
+  max-width: 320px;
+  background: #ffffff;
+  padding: 35px 25px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(11, 35, 64, 0.10);
+}
+
+.about-who-symbol {
+  width: 110px;
+  height: 110px;
+  background: var(--navy);
+  border-radius: 30px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 25px;
+  color: white;
+  font: 800 65px Manrope;
+  position: relative;
+}
+
+.about-who-symbol span {
+  color: #4fd0c4;
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  font-size: 30px;
+}
+
+.about-who-card-text strong {
+  display: block;
+  font: 800 20px Manrope;
+  color: var(--navy);
+}
+
+.about-who-card-text small {
+  display: block;
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.about-who-badge {
+  position: absolute;
+  bottom: 25px;
+  left: -15px;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(11, 35, 64, 0.10);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.about-who-badge span {
+  color: var(--teal);
+  margin-right: 8px;
+}
+
+.about-who-content h2 {
+  font-size: 39px;
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+.about-who-content h2 span {
+  color: var(--teal);
+}
+
+.about-who-content p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+
+/* MISSION AND VISION */
+
+.about-mission-section {
+  padding: 85px 7%;
+  background: var(--pale);
+}
+
+.about-section-heading {
+  max-width: 750px;
+  text-align: center;
+  margin: 0 auto 45px;
+}
+
+.about-section-heading h2 {
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+.about-section-heading h2 span {
+  color: var(--teal);
+}
+
+.about-section-heading > p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.about-mission-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.about-purpose-card {
+  padding: 38px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  transition: 0.3s ease;
+}
+
+.about-purpose-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(11, 35, 64, 0.07);
+}
+
+.about-purpose-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  background: #e5f6f5;
+  border-radius: 16px;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.about-card-label {
+  display: block;
+  color: var(--teal-dark);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.about-purpose-card h3 {
+  font-size: 23px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.about-purpose-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+
+
+/* CORE VALUES */
+
+.about-values-section {
+  padding: 90px 7%;
+  background: #ffffff;
+}
+
+.about-values-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.about-value-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.about-value-card:hover {
+  transform: translateY(-5px);
+  border-color: #b9e4e1;
+  box-shadow: 0 14px 35px rgba(11, 35, 64, 0.06);
+}
+
+.about-value-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: #e7f6f4;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.about-value-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.about-value-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+
+/* OUR APPROACH */
+
+.about-approach-section {
+  padding: 90px 8%;
+  background: var(--pale);
+}
+
+.about-approach-content {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-approach-text h2 {
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.about-approach-text h2 span {
+  display: block;
+  color: var(--teal);
+}
+
+.about-approach-text > p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.about-approach-text .button {
+  margin-top: 10px;
+}
+
+.about-approach-list {
+  display: grid;
+  gap: 16px;
+}
+
+.about-approach-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px;
+  border-radius: 15px;
+  background: #ffffff;
+  border: 1px solid #e4efef;
+}
+
+.about-approach-item > span {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #e5f6f5;
+  color: var(--teal);
+  font: 800 16px Manrope;
+  border-radius: 14px;
+}
+
+.about-approach-item h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.about-approach-item p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* ABOUT CTA */
+
+.about-cta-section {
+  padding: 85px 7%;
+  background: var(--teal);
+  text-align: center;
+  color: white;
+}
+
+.about-cta-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.about-cta-section .about-eyebrow {
+  color: #d5fffb;
+}
+
+.about-cta-section h2 {
+  color: white;
+  font-size: clamp(32px, 4.5vw, 46px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.about-cta-section h2 span {
+  display: block;
+  color: #d5fff9;
+}
+
+.about-cta-section p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: #e4fffc;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-cta-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.about-cta-section .button-white {
+  background: #ffffff;
+  color: var(--navy);
+}
+
+.about-cta-outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.about-cta-outline:hover {
+  background: white;
+  color: var(--navy);
+}
+
+
+/* ABOUT RESPONSIVE */
+
+@media (max-width: 950px) {
+
+  .about-who-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-who-visual {
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .about-approach-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 760px) {
+
+  .about-page-hero {
+    padding: 70px 6%;
+  }
+
+  .about-page-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1.3px;
+  }
+
+  .about-page-hero p {
+    font-size: 15px;
+  }
+
+  .about-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .about-hero-buttons .button {
+    width: 100%;
+  }
+
+  .about-who-section,
+  .about-mission-section,
+  .about-values-section,
+  .about-approach-section,
+  .about-cta-section {
+    padding: 65px 6%;
+  }
+
+  .about-who-visual {
+    min-height: 330px;
+    padding: 20px;
+  }
+
+  .about-who-badge {
+    left: 5px;
+    bottom: 15px;
+    font-size: 11px;
+    padding: 12px;
+  }
+
+  .about-who-content h2 {
+    font-size: 32px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-purpose-card {
+    padding: 28px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-value-card {
+    padding: 25px;
+  }
+
+  .about-approach-text h2 {
+    font-size: 35px;
+  }
+
+  .about-approach-item {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .about-cta-section h2 {
+    font-size: 33px;
+  }
+
+  .about-cta-buttons {
+    flex-direction: column;
+  }
+
+  .about-cta-buttons .button {
+    width: 100%;
+  }
+
+}
+
+/* ==========================================
+   NURSEMAP CANADA - SERVICES PAGE
+========================================== */
+
+/* SERVICES HERO */
+
+.services-page-hero {
+  padding: 85px 7%;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(13, 158, 154, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(110deg, #f2fafa, #ffffff 70%);
+  text-align: center;
+}
+
+.services-hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.services-eyebrow {
+  display: inline-block;
+  color: var(--teal-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.services-hero-content h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 20px 0;
+}
+
+.services-hero-content > p {
+  max-width: 760px;
+  margin: 18px auto;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.services-hero-content .services-hero-bold {
+  color: var(--navy);
+}
+
+.services-hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+
+/* SERVICES SECTION */
+
+.services-page-section {
+  padding: 85px 7%;
+  background: #f4f9fa;
+}
+
+.services-page-heading {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.services-page-heading h2 {
+  font-size: 40px;
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.services-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: stretch;
+}
+
+
+/* SERVICE CARDS */
+
+.services-page-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  padding: 32px 28px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  transition: 0.3s ease;
+}
+
+.services-page-card:hover {
+  transform: translateY(-6px);
+  border-color: #b9e4e1;
+  box-shadow: 0 18px 40px rgba(11, 35, 64, 0.08);
+}
+
+.services-page-card .service-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #e5f6f4;
+  color: var(--teal-dark);
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  flex-shrink: 0;
+}
+
+.services-page-card .service-icon span {
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+}
+
+.services-page-card h3 {
+  font-size: 20px;
+  line-height: 1.45;
+  margin-bottom: 16px;
+}
+
+.services-page-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 17px;
+}
+
+.services-page-card ul {
+  padding-left: 20px;
+  margin: 0 0 18px;
+}
+
+.services-page-card ul li {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.75;
+  margin-bottom: 7px;
+}
+
+.services-page-card strong {
+  color: var(--navy);
+  line-height: 1.8;
+}
+
+.services-page-card .services-card-statement {
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+
+/* FEATURED NCLEX CARD */
+
+.services-highlight-card {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.services-highlight-card .service-icon {
+  background: rgba(255, 255, 255, 0.12);
+  color: #55d0c6;
+}
+
+.services-highlight-card h3 {
+  color: #ffffff;
+}
+
+.services-highlight-card p {
+  color: #d4e3ed;
+}
+
+
+/* WHATSAPP CTA */
+
+.services-whatsapp-section {
+  padding: 85px 7%;
+  background: linear-gradient(120deg, #0B2340, #087b78);
+  text-align: center;
+  color: #ffffff;
+}
+
+.services-whatsapp-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.services-whatsapp-content .section-label {
+  color: #d5fff9;
+}
+
+.services-whatsapp-content h2 {
+  color: #ffffff;
+  font-size: clamp(32px, 4.5vw, 46px);
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.services-whatsapp-content h2 span {
+  display: block;
+  color: #55d0c6;
+}
+
+.services-whatsapp-content p {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  color: #e4fffc;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 28px;
+  border-radius: 50px;
+  background: #25D366;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.whatsapp-button:hover {
+  background: #1ebe5d;
+  transform: translateY(-3px);
+}
+
+
+/* SERVICES FOOTER LAYOUT */
+
+.services-footer-content {
+  max-width: 1200px;
+  margin: 0 auto 35px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 45px;
+  text-align: left;
+}
+
+.services-footer-brand img {
+  width: 220px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.services-footer-brand p {
+  max-width: 360px;
+  color: #c0d0dc;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.services-footer-links,
+.services-footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.services-footer-content h3 {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.services-footer-links a,
+.services-footer-contact a {
+  color: #c0d0dc;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.services-footer-links a:hover,
+.services-footer-contact a:hover {
+  color: #55d0c6;
+}
+
+.services-footer-contact p {
+  color: #c0d0dc;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #c0d0dc;
+  font-size: 12px;
+}
+
+.footer-bottom a {
+  color: #55d0c6;
+}
+
+
+/* FLOATING WHATSAPP */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.1);
+  background: #1ebe5d;
+}
+
+.whatsapp-symbol {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+
+/* SERVICES TABLET */
+
+@media (max-width: 1000px) {
+
+  .services-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+
+/* SERVICES MOBILE */
+
+@media (max-width: 760px) {
+
+  .services-page-hero {
+    padding: 65px 6%;
+  }
+
+  .services-hero-content h1 {
+    font-size: 38px;
+    letter-spacing: -1px;
+  }
+
+  .services-hero-content > p {
+    font-size: 15px;
+  }
+
+  .services-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .services-hero-buttons .button {
+    width: 100%;
+  }
+
+  .services-page-section,
+  .services-whatsapp-section {
+    padding: 65px 6%;
+  }
+
+  .services-page-heading h2 {
+    font-size: 32px;
+  }
+
+  .services-page-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .services-page-card {
+    padding: 28px 24px;
+  }
+
+  .services-page-card h3 {
+    font-size: 19px;
+  }
+
+  .services-page-card ul li {
+    font-size: 14px;
+  }
+
+  .services-whatsapp-content h2 {
+    font-size: 34px;
+  }
+
+  .services-footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .floating-whatsapp {
+    right: 18px;
+    bottom: 18px;
+    width: 55px;
+    height: 55px;
+  }
+
+}
+
+/* ============================
+   NURSEMAP CANADA FAQ PAGE
+============================ */
+
+.faq-hero {
+  background: linear-gradient(120deg, #0B2340, #123c5a);
+  padding: 90px 6%;
+  text-align: center;
+  color: #ffffff;
+}
+
+.faq-hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.faq-eyebrow {
+  display: inline-block;
+  color: #D7A84B;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.faq-hero h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.faq-hero p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: #e1eaf1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.faq-hero-btn {
+  display: inline-block;
+  background: #0D9E9A;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.faq-hero-btn:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+/* FAQ MAIN SECTION */
+
+.faq-section {
+  padding: 80px 6%;
+  background: #f7fbfc;
+}
+
+.faq-section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.faq-label {
+  color: #0D9E9A;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.faq-section-heading h2 {
+  font-family: "Manrope", sans-serif;
+  color: #0B2340;
+  font-size: clamp(27px, 4vw, 38px);
+  margin: 15px 0;
+}
+
+.faq-section-heading p {
+  color: #66778a;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* FAQ CONTAINER */
+
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faq-category {
+  margin-bottom: 45px;
+}
+
+.faq-category h3 {
+  font-family: "Manrope", sans-serif;
+  color: #0B2340;
+  font-size: 22px;
+  margin-bottom: 20px;
+  padding-left: 15px;
+  border-left: 4px solid #0D9E9A;
+}
+
+/* FAQ ITEMS */
+
+.faq-item {
+  background: #ffffff;
+  border: 1px solid #e4ecef;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(11, 35, 64, 0.04);
+  transition: 0.3s;
+}
+
+.faq-item:hover {
+  border-color: #0D9E9A;
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  padding: 22px 55px 22px 22px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #0B2340;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  background: #eaf7f6;
+  color: #0D9E9A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+  background: #0D9E9A;
+  color: #ffffff;
+}
+
+.faq-answer {
+  padding: 0 22px 22px;
+  border-top: 1px solid #eef2f4;
+}
+
+.faq-answer p {
+  color: #66778a;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 15px 0 0;
+}
+
+.faq-answer strong {
+  color: #0B2340;
+}
+
+/* FAQ CTA */
+
+.faq-cta-section {
+  background: linear-gradient(120deg, #0B2340, #123c5a);
+  padding: 75px 6%;
+  text-align: center;
+  color: #ffffff;
+}
+
+.faq-cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.faq-cta-content > span {
+  color: #D7A84B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.faq-cta-content h2 {
+  font-family: "Manrope", sans-serif;
+  color: #ffffff;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.3;
+  margin: 18px 0;
+}
+
+.faq-cta-content p {
+  color: #dce7ef;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.faq-cta-button {
+  display: inline-block;
+  background: #D7A84B;
+  color: #0B2340;
+  padding: 15px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.faq-cta-button:hover {
+  background: #e6bd6b;
+  transform: translateY(-2px);
+}
+
+/* FAQ MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .faq-hero {
+    padding: 65px 6%;
+  }
+
+  .faq-hero p {
+    font-size: 15px;
+  }
+
+  .faq-section {
+    padding: 55px 5%;
+  }
+
+  .faq-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .faq-category h3 {
+    font-size: 19px;
+  }
+
+  .faq-item summary {
+    font-size: 15px;
+    padding: 18px 48px 18px 17px;
+  }
+
+  .faq-item summary::after {
+    right: 15px;
+  }
+
+  .faq-answer {
+    padding: 0 17px 18px;
+  }
+
+  .faq-answer p {
+    font-size: 14px;
+  }
+
+  .faq-cta-section {
+    padding: 55px 6%;
+  }
+
+}
+
+/* ====================================
+   NURSEMAP CANADA CONTACT PAGE
+==================================== */
+
+.contact-hero {
+  background: linear-gradient(120deg, #0B2340, #123c5a);
+  padding: 85px 6%;
+  color: #ffffff;
+  text-align: center;
+}
+
+.contact-hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.contact-eyebrow {
+  display: inline-block;
+  color: #D7A84B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.contact-hero h1 {
+  font-family: "Manrope", sans-serif;
+  color: #ffffff;
+  font-size: clamp(32px, 5vw, 50px);
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.contact-hero p {
+  color: #e1eaf1;
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* CONTACT MAIN SECTION */
+
+.contact-section {
+  padding: 80px 6%;
+  background: #f5f9fb;
+}
+
+.contact-section-heading {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.contact-section-heading > span {
+  color: #0D9E9A;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.contact-section-heading h2 {
+  color: #0B2340;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(28px, 4vw, 38px);
+  margin: 15px 0;
+}
+
+.contact-section-heading p {
+  color: #66778a;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* CONTACT GRID */
+
+.contact-grid {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.35fr;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.contact-info-card,
+.contact-form-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 35px;
+  border: 1px solid #e4ecef;
+  box-shadow: 0 8px 30px rgba(11, 35, 64, 0.05);
+}
+
+.contact-info-card {
+  background: #0B2340;
+  color: #ffffff;
+}
+
+.contact-info-card h3,
+.contact-form-card h3 {
+  font-family: "Manrope", sans-serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.contact-info-card h3 {
+  color: #ffffff;
+}
+
+.contact-form-card h3 {
+  color: #0B2340;
+}
+
+.contact-info-intro,
+.contact-form-intro {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.contact-info-intro {
+  color: #dce7ef;
+}
+
+.contact-form-intro {
+  color: #66778a;
+}
+
+/* CONTACT INFORMATION ITEMS */
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.contact-info-icon {
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: rgba(13, 158, 154, 0.15);
+  color: #53d1ca;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+}
+
+.contact-info-item h4 {
+  color: #ffffff;
+  font-size: 15px;
+  margin: 0 0 7px;
+}
+
+.contact-info-item p {
+  color: #dce7ef;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* WHATSAPP BUTTON */
+
+.contact-whatsapp-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #ffffff;
+  background: #0D9E9A;
+  padding: 15px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  margin-top: 30px;
+  transition: 0.3s;
+}
+
+.contact-whatsapp-btn:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+/* CONTACT FORM */
+
+.contact-form-card {
+  min-width: 0;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.contact-form-group {
+  margin-bottom: 20px;
+  min-width: 0;
+}
+
+.contact-form-group label {
+  display: block;
+  color: #0B2340;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.contact-form-group input,
+.contact-form-group select,
+.contact-form-group textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dce6eb;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 14px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  color: #18304a;
+  outline: none;
+  transition: 0.3s;
+}
+
+.contact-form-group input:focus,
+.contact-form-group select:focus,
+.contact-form-group textarea:focus {
+  border-color: #0D9E9A;
+  box-shadow: 0 0 0 3px rgba(13, 158, 154, 0.1);
+}
+
+.contact-form-group textarea {
+  resize: vertical;
+  min-height: 150px;
+  line-height: 1.7;
+}
+
+.contact-form-group input::placeholder,
+.contact-form-group textarea::placeholder {
+  color: #9aa9b5;
+}
+
+/* FORM BUTTON */
+
+.contact-submit-btn {
+  width: 100%;
+  border: none;
+  background: #0D9E9A;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: "DM Sans", sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-submit-btn:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+.contact-form-note {
+  text-align: center;
+  color: #66778a;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 15px;
+}
+
+/* BOTTOM CTA */
+
+.contact-bottom-cta {
+  background: linear-gradient(120deg, #0B2340, #123c5a);
+  color: #ffffff;
+  text-align: center;
+  padding: 75px 6%;
+}
+
+.contact-bottom-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.contact-bottom-content > span {
+  color: #D7A84B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.contact-bottom-content h2 {
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.35;
+  margin: 18px 0;
+}
+
+.contact-bottom-content p {
+  color: #dce7ef;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.contact-bottom-btn {
+  display: inline-block;
+  background: #D7A84B;
+  color: #0B2340;
+  padding: 15px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-bottom-btn:hover {
+  background: #e6bd6b;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE CONTACT PAGE */
+
+@media (max-width: 900px) {
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info-card,
+  .contact-form-card {
+    padding: 30px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .contact-hero {
+    padding: 60px 6%;
+  }
+
+  .contact-hero p {
+    font-size: 15px;
+  }
+
+  .contact-section {
+    padding: 55px 5%;
+  }
+
+  .contact-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .contact-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact-info-card,
+  .contact-form-card {
+    padding: 23px;
+  }
+
+  .contact-bottom-cta {
+    padding: 55px 6%;
+  }
+
+}
+
+/* ==========================================================
+   NURSEMAP CANADA - NEW HOMEPAGE DESIGN
+   Add this section at the very bottom of css/style.css
+   ========================================================== */
+
+
+/* HOME HERO */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  padding: 45px 6%;
+  min-height: 540px;
+  background: linear-gradient(110deg, #f1f9fa, #ffffff);
+  overflow: hidden;
+}
+
+.home-hero-content {
+  max-width: 620px;
+}
+
+.home-hero h1 {
+  font-size: clamp(40px, 4.5vw, 62px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+  margin: 20px 0;
+}
+
+.home-hero h1 span {
+  display: block;
+  color: var(--teal);
+}
+
+.home-hero-content > p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 540px;
+}
+
+.home-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.home-hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.home-check {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e3f5f2;
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.home-hero-trust strong,
+.home-hero-trust small {
+  display: block;
+}
+
+.home-hero-trust strong {
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.home-hero-trust small {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+
+/* HERO IMAGE */
+
+.home-hero-image {
+  position: relative;
+  width: 100%;
+  height: 490px;
+  border-radius: 24px;
+  overflow: visible;
+}
+
+.home-hero-image > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(11, 35, 64, 0.12);
+}
+
+.home-image-badge {
+  position: absolute;
+  bottom: 25px;
+  left: -20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(11, 35, 64, 0.14);
+}
+
+.home-badge-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #e5f6f3;
+  color: var(--teal);
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.home-image-badge strong,
+.home-image-badge small {
+  display: block;
+}
+
+.home-image-badge strong {
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.home-image-badge small {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+
+/* WELCOME SECTION */
+
+.home-welcome {
+  padding: 55px 6%;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 45px;
+  align-items: center;
+  background: #ffffff;
+}
+
+.home-welcome-image {
+  height: 320px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.home-welcome-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-welcome-content h2 {
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.25;
+  margin: 15px 0;
+}
+
+.home-welcome-content h2 span {
+  color: var(--teal);
+  display: block;
+}
+
+.home-welcome-content p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+
+/* HOMEPAGE SECTION HEADINGS */
+
+.home-section-heading {
+  max-width: 760px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.home-section-heading h2 {
+  font-size: 38px;
+  margin: 14px 0;
+}
+
+.home-section-heading h2 span {
+  color: var(--teal);
+}
+
+.home-section-heading p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+
+/* SERVICES PREVIEW */
+
+.home-services {
+  padding: 65px 6%;
+  background: #eaf8f8;
+}
+
+.home-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.home-service-card {
+  background: #ffffff;
+  padding: 28px 22px;
+  border: 1px solid #e1eeee;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.home-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(11, 35, 64, 0.08);
+  border-color: #b9e4e1;
+}
+
+.home-service-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  background: #e5f6f4;
+  color: var(--teal);
+  font-size: 25px;
+  border-radius: 50%;
+}
+
+.home-service-card h3 {
+  font-size: 17px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.home-service-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.home-service-card a {
+  display: inline-block;
+  color: var(--teal-dark);
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.home-services-button {
+  text-align: center;
+  margin-top: 35px;
+}
+
+
+/* WHY CHOOSE NURSEMAP */
+
+.home-why {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.home-why-content {
+  padding: 65px 7%;
+}
+
+.home-why-content h2 {
+  font-size: clamp(30px, 3.4vw, 43px);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.home-why-content h2 span {
+  display: block;
+  color: var(--teal);
+}
+
+.home-why-content > p {
+  max-width: 520px;
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.home-benefits {
+  padding: 0;
+  margin: 25px 0;
+  list-style: none;
+}
+
+.home-benefits li {
+  margin-bottom: 13px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.home-benefits li::first-letter {
+  color: var(--teal);
+}
+
+.home-why-image {
+  height: 480px;
+  overflow: hidden;
+}
+
+.home-why-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* NURSING JOURNEY PREVIEW */
+
+.home-journey {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: center;
+  gap: 35px;
+  padding: 45px 6%;
+  background: linear-gradient(110deg, #edf9f9, #f8fcfc);
+}
+
+.home-journey-image {
+  height: 230px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.home-journey-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.home-journey-content h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.home-journey-content h2 span {
+  display: block;
+  color: var(--teal);
+}
+
+.home-journey-content p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 14px;
+  max-width: 600px;
+  margin-bottom: 22px;
+}
+
+
+/* JOURNEY STEPS */
+
+.home-journey-steps {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.home-step {
+  flex: 1;
+  text-align: center;
+  max-width: 220px;
+}
+
+.home-step-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  font: 800 17px Manrope;
+}
+
+.home-step strong {
+  display: block;
+  color: var(--navy);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.home-step-arrow {
+  font-size: 25px;
+  color: var(--teal-dark);
+  font-weight: 700;
+}
+
+
+/* TESTIMONIAL SECTION */
+
+.home-testimonial {
+  padding: 65px 6%;
+  background: #ffffff;
+}
+
+.home-testimonial-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.home-testimonial-heading h2 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.home-testimonial-card {
+  max-width: 850px;
+  margin: auto;
+  padding: 28px 35px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(11, 35, 64, 0.05);
+}
+
+.home-testimonial-icon {
+  font-size: 55px;
+  line-height: 1;
+  color: var(--teal);
+  font-family: Georgia, serif;
+}
+
+.home-testimonial-card p {
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 15px;
+}
+
+.home-testimonial-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+
+/* CONTACT CTA */
+
+.home-cta {
+  background: linear-gradient(110deg, #087b78, #0D9E9A);
+  padding: 35px 6%;
+  color: #ffffff;
+}
+
+.home-cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.home-cta-icon {
+  font-size: 45px;
+  flex-shrink: 0;
+}
+
+.home-cta h2 {
+  color: #ffffff;
+  font-size: 27px;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+.home-cta p {
+  color: #e1fffc;
+  font-size: 14px;
+  margin: 0;
+}
+
+.home-cta .button-white {
+  border-radius: 50px;
+  padding: 15px 25px;
+  flex-shrink: 0;
+}
+
+
+/* HOMEPAGE FOOTER */
+
+.home-footer {
+  background: #081b31;
+  color: #c0d0dc;
+  padding: 45px 6% 20px;
+}
+
+.home-footer-main {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 35px;
+  padding-bottom: 35px;
+}
+
+.home-footer-brand img {
+  width: 220px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.home-footer-brand p {
+  max-width: 300px;
+  color: #c0d0dc;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.home-footer h3 {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.home-footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.home-footer-links a,
+.home-footer-contact a {
+  color: #c0d0dc;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.home-footer-links a:hover,
+.home-footer-contact a:hover {
+  color: #55d0c6;
+}
+
+.home-footer-contact p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.home-footer-bottom {
+  max-width: 1300px;
+  margin: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.home-footer-bottom p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.home-footer-credit a {
+  font-weight: 800;
+  color: #0D9E9A;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.home-footer-credit a:hover {
+  color: #55d0c6;
+}
+
+.home-footer-disclaimer {
+  max-width: 900px;
+  margin: 20px auto 0;
+  text-align: center;
+  color: #91a7ba;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+
+/* HOMEPAGE TABLET */
+
+@media (max-width: 1000px) {
+
+  .home-hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .home-hero h1 {
+    font-size: 43px;
+  }
+
+  .home-hero-image {
+    height: 420px;
+  }
+
+  .home-service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* HOMEPAGE MOBILE */
+
+@media (max-width: 760px) {
+
+  .home-hero {
+    grid-template-columns: 1fr;
+    padding: 45px 6%;
+    gap: 30px;
+  }
+
+  .home-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+  }
+
+  .home-hero-content > p {
+    font-size: 15px;
+  }
+
+  .home-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-hero-buttons .button {
+    width: 100%;
+  }
+
+  .home-hero-image {
+    height: 390px;
+  }
+
+  .home-image-badge {
+    left: 10px;
+    bottom: 15px;
+  }
+
+
+  /* Welcome */
+
+  .home-welcome {
+    grid-template-columns: 1fr;
+    padding: 50px 6%;
+    gap: 28px;
+  }
+
+  .home-welcome-image {
+    height: 280px;
+  }
+
+  .home-welcome-content h2 {
+    font-size: 31px;
+  }
+
+
+  /* Services */
+
+  .home-services {
+    padding: 55px 6%;
+  }
+
+  .home-section-heading h2 {
+    font-size: 32px;
+  }
+
+  .home-service-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .home-service-card {
+    padding: 25px;
+  }
+
+  .home-service-card p {
+    min-height: auto;
+  }
+
+
+  /* Why NurseMap */
+
+  .home-why {
+    grid-template-columns: 1fr;
+  }
+
+  .home-why-content {
+    padding: 55px 6%;
+  }
+
+  .home-why-content h2 {
+    font-size: 34px;
+  }
+
+  .home-why-image {
+    height: 350px;
+  }
+
+
+  /* Journey */
+
+  .home-journey {
+    grid-template-columns: 1fr;
+    padding: 50px 6%;
+    gap: 25px;
+  }
+
+  .home-journey-image {
+    height: 250px;
+  }
+
+  .home-journey-content h2 {
+    font-size: 32px;
+  }
+
+  .home-journey-steps {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .home-step {
+    width: 100%;
+  }
+
+  .home-step-arrow {
+    transform: rotate(90deg);
+  }
+
+
+  /* Testimonial */
+
+  .home-testimonial {
+    padding: 55px 6%;
+  }
+
+  .home-testimonial-heading h2 {
+    font-size: 29px;
+  }
+
+  .home-testimonial-card {
+    padding: 24px;
+    gap: 12px;
+  }
+
+  .home-testimonial-card p {
+    font-size: 14px;
+  }
+
+
+  /* CTA */
+
+  .home-cta {
+    padding: 40px 6%;
+  }
+
+  .home-cta-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .home-cta h2 {
+    font-size: 27px;
+  }
+
+  .home-cta .button {
+    width: 100%;
+  }
+
+
+  /* Footer */
+
+  .home-footer {
+    padding: 40px 6% 20px;
+  }
+
+  .home-footer-main {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .home-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .home-footer-credit a {
+    font-size: 15px;
+  }
+
+}
+
+/* ==========================================
+   NURSEMAP CANADA - CONTACT / INTAKE FORM
+   ========================================== */
+
+.nursemap-contact-page {
+  background: #f5f9fc;
+  color: #18304a;
+}
+
+/* CONTACT HERO */
+
+.nursemap-contact-page .intake-hero {
+  background: linear-gradient(135deg, #0B2340 0%, #12385a 100%);
+  padding: 85px 7%;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.nursemap-contact-page .intake-hero-content {
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.nursemap-contact-page .intake-label {
+  display: inline-block;
+  color: #D7A84B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.nursemap-contact-page .intake-hero h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 22px;
+  max-width: 750px;
+}
+
+.nursemap-contact-page .intake-hero h1 span {
+  color: #45c5bc;
+}
+
+.nursemap-contact-page .intake-hero-content > p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #dce8f2;
+  max-width: 700px;
+  margin-bottom: 28px;
+}
+
+.nursemap-contact-page .intake-hero-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 16px 20px;
+  border-radius: 12px;
+  max-width: 650px;
+}
+
+.nursemap-contact-page .intake-hero-note > span {
+  background: #0D9E9A;
+  color: #ffffff;
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.nursemap-contact-page .intake-hero-note p {
+  color: #ffffff;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* FORM SECTION */
+
+.nursemap-contact-page .intake-form-section {
+  padding: 75px 6%;
+}
+
+.nursemap-contact-page .intake-form-wrapper {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.nursemap-contact-page .intake-form-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.nursemap-contact-page .intake-form-heading .intake-label {
+  color: #0D9E9A;
+}
+
+.nursemap-contact-page .intake-form-heading h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  color: #0B2340;
+  margin-bottom: 12px;
+}
+
+.nursemap-contact-page .intake-form-heading p {
+  color: #66778a;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.nursemap-contact-page .required-mark {
+  color: #d94b4b;
+}
+
+
+/* FORM CARDS */
+
+.nursemap-contact-page .intake-form-card {
+  background: #ffffff;
+  border: 1px solid #e5edf3;
+  border-radius: 18px;
+  padding: 35px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 30px rgba(11, 35, 64, 0.04);
+}
+
+.nursemap-contact-page .intake-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.nursemap-contact-page .intake-number {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7f5f4;
+  color: #087b78;
+  font-weight: 800;
+  font-size: 16px;
+  border-radius: 14px;
+}
+
+.nursemap-contact-page .intake-section-heading h3 {
+  color: #0B2340;
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+.nursemap-contact-page .intake-section-heading p {
+  color: #758599;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+/* GRID */
+
+.nursemap-contact-page .intake-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.nursemap-contact-page .intake-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.nursemap-contact-page .intake-full-field {
+  margin-top: 23px;
+}
+
+.nursemap-contact-page .intake-field label {
+  color: #18304a;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.nursemap-contact-page .intake-field label span {
+  color: #d94b4b;
+}
+
+
+/* INPUTS */
+
+.nursemap-contact-page .intake-field input,
+.nursemap-contact-page .intake-field select,
+.nursemap-contact-page .intake-field textarea {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid #dce5ed;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #18304a;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  box-sizing: border-box;
+}
+
+.nursemap-contact-page .intake-field input,
+.nursemap-contact-page .intake-field select {
+  min-height: 50px;
+}
+
+.nursemap-contact-page .intake-field textarea {
+  resize: vertical;
+  min-height: 130px;
+  line-height: 1.7;
+}
+
+.nursemap-contact-page .intake-field input::placeholder,
+.nursemap-contact-page .intake-field textarea::placeholder {
+  color: #9aa8b6;
+}
+
+.nursemap-contact-page .intake-field input:focus,
+.nursemap-contact-page .intake-field select:focus,
+.nursemap-contact-page .intake-field textarea:focus {
+  border-color: #0D9E9A;
+  box-shadow: 0 0 0 3px rgba(13, 158, 154, 0.12);
+}
+
+
+/* CONSENT */
+
+.nursemap-contact-page .intake-consent {
+  background: #edf7f7;
+  border: 1px solid #d6eceb;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 30px 0;
+}
+
+.nursemap-contact-page .intake-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  color: #43566a;
+  line-height: 1.7;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nursemap-contact-page .intake-checkbox input {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  margin-top: 4px;
+  accent-color: #0D9E9A;
+}
+
+
+/* SUBMIT */
+
+.nursemap-contact-page .intake-submit-area {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.nursemap-contact-page .intake-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: #0D9E9A;
+  color: #ffffff;
+  border: none;
+  padding: 17px 30px;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.nursemap-contact-page .intake-submit-btn:hover {
+  background: #087b78;
+  transform: translateY(-2px);
+}
+
+.nursemap-contact-page .intake-submit-btn span {
+  font-size: 20px;
+}
+
+.nursemap-contact-page .intake-submit-area p {
+  font-size: 13px;
+  color: #7b8b9b;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 768px) {
+
+  .nursemap-contact-page .intake-hero {
+    padding: 65px 6%;
+  }
+
+  .nursemap-contact-page .intake-form-section {
+    padding: 55px 5%;
+  }
+
+  .nursemap-contact-page .intake-form-card {
+    padding: 25px;
+  }
+
+  .nursemap-contact-page .intake-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+}
+
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 480px) {
+
+  .nursemap-contact-page .intake-hero {
+    padding: 50px 5%;
+  }
+
+  .nursemap-contact-page .intake-hero-content > p {
+    font-size: 15px;
+  }
+
+  .nursemap-contact-page .intake-form-section {
+    padding: 40px 4%;
+  }
+
+  .nursemap-contact-page .intake-form-card {
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+
+  .nursemap-contact-page .intake-section-heading {
+    gap: 12px;
+  }
+
+  .nursemap-contact-page .intake-number {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 11px;
+  }
+
+  .nursemap-contact-page .intake-section-heading h3 {
+    font-size: 19px;
+  }
+
+  .nursemap-contact-page .intake-field input,
+  .nursemap-contact-page .intake-field select,
+  .nursemap-contact-page .intake-field textarea {
+    font-size: 14px;
+  }
+
+  .nursemap-contact-page .intake-submit-btn {
+    width: 100%;
+  }
+
+}
+
+
+
