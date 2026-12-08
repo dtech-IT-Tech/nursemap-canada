@@ -1,0 +1,44 @@
+
+/* NurseMap contact form: repeatable education and work-history entries */
+.repeat-entry {
+  position: relative;
+  padding: 22px;
+  margin: 0 0 18px;
+  border: 1px solid rgba(11, 35, 64, 0.14);
+  border-radius: 12px;
+  background: rgba(13, 158, 154, 0.035);
+}
+.repeat-entry-title {
+  grid-column: 1 / -1;
+  margin: 0 0 4px;
+  color: #0B2340;
+  font-family: "Manrope", sans-serif;
+}
+.date-group { min-width: 0; }
+.date-group > label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.date-parts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.date-parts input { min-width: 0; width: 100%; }
+.repeat-add-btn {
+  border: 1px solid #0D9E9A;
+  border-radius: 7px;
+  padding: 11px 16px;
+  background: transparent;
+  color: #087b78;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.repeat-add-btn:disabled { opacity: .55; cursor: not-allowed; }
+.repeat-limit-note { margin: 8px 0 0; font-size: .88rem; opacity: .75; }
+@media (max-width: 600px) {
+  .repeat-entry { padding: 15px; }
+  .date-parts { gap: 5px; }
+}
